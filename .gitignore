@@ -216,3 +216,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# --- Project-specific ---
+.env
+praw.ini
+
+data/
+*.zst
+*.zst_blocks
+*.jsonl
+*.parquet
+
+*.csv
+!labels/*.csv
+
+models/
+*.safetensors
+
+.DS_Store
